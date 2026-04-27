@@ -1,0 +1,22 @@
+# Web Server & API
+fastapi
+uvicorn[standard]
+
+# Database (Async MongoDB)
+motor
+pymongo
+certifi
+
+# Document Parsing
+pdfplumber
+pymupdf
+
+# AI & LLM
+openai
+python-dotenv
+
+# Math & Semantic Similarity
+numpy
+scikit-learn
+
+python-multipart
